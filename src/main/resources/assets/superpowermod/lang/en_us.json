@@ -1,0 +1,37 @@
+{
+  "key.category.superpowermod.abilities": "Superpowers",
+  "key.superpowermod.sky_slam": "Sky Slam",
+  "key.superpowermod.titan_throw": "Titan Throw",
+  "key.superpowermod.viltrumite_flight": "Viltrumite Flight: take off / land",
+  "key.superpowermod.carry": "Flight: pick up / release",
+
+  "ability.superpowermod.sky_slam": "Sky Slam",
+  "ability.superpowermod.titan_throw": "Titan Throw",
+  "ability.superpowermod.viltrumite_flight": "Viltrumite Flight",
+
+  "message.superpowermod.cooldown": "%1$s ready in %2$ss",
+  "message.superpowermod.busy": "You cannot use an ability right now",
+  "message.superpowermod.no_target": "No player in grabbing range",
+  "message.superpowermod.target_busy": "That player cannot be grabbed right now",
+  "message.superpowermod.not_here": "Sky Slam needs open ground, not water or lava",
+  "message.superpowermod.flying": "Stop flying first",
+  "message.superpowermod.flight_disabled": "Flight is turned off on this server",
+  "message.superpowermod.flight_not_here": "You cannot take off from water, lava or a bed",
+  "message.superpowermod.flight_ground_only": "Flight can only start from the ground",
+  "message.superpowermod.too_fast": "Flying too fast: pulled back",
+  "message.superpowermod.carry_disabled": "Carrying is turned off on this server",
+  "message.superpowermod.no_passenger": "Nobody in range that can be carried",
+  "message.superpowermod.carried": "You are being carried",
+  "message.superpowermod.carried_can_leave": "You are being carried. Sneak to let go",
+
+  "subtitles.superpowermod.slam_launch": "Hero launches",
+  "subtitles.superpowermod.slam_dive": "Hero dives",
+  "subtitles.superpowermod.slam_impact": "Ground smashes",
+  "subtitles.superpowermod.titan_grab": "Titan grabs",
+  "subtitles.superpowermod.titan_throw": "Titan throws",
+  "subtitles.superpowermod.titan_land": "Body crashes down",
+  "subtitles.superpowermod.flight_takeoff": "Hero takes off",
+  "subtitles.superpowermod.flight_boom": "Sonic boom",
+  "subtitles.superpowermod.flight_land": "Hero touches down",
+  "subtitles.superpowermod.flight_wind": "Air rushes past"
+}

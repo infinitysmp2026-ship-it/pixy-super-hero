@@ -1,0 +1,54 @@
+{
+  "skySlam": {
+    "cooldownSeconds": 8.0,
+    "jumpHeight": 22.0,
+    "diveSpeed": 2.4,
+    "aimRange": 40.0,
+    "shockwaveRadius": 9.0,
+    "knockbackStrength": 1.8,
+    "knockbackUpward": 0.9,
+    "shockwaveDamage": 0.0,
+    "breakBlocks": true,
+    "blockRadius": 4,
+    "blockDepth": 2,
+    "maxBlocks": 250,
+    "maxBlockHardness": 25.0,
+    "dropBrokenBlocks": false
+  },
+  "titanThrow": {
+    "cooldownSeconds": 10.0,
+    "grabRange": 4.5,
+    "holdTicks": 30,
+    "throwStrength": 2.8,
+    "throwUpward": 0.9,
+    "landingDamage": 0.0
+  },
+  "protection": {
+    "protectBlockEntities": true,
+    "protectedBlocks": [],
+    "protectNeighbours": true
+  },
+  "flight": {
+    "enabled": true,
+    "cooldownSeconds": 0.0,
+    "hoverSpeed": 0.35,
+    "verticalSpeed": 0.35,
+    "maxSpeed": 2.2,
+    "acceleration": 0.045,
+    "deceleration": 0.08,
+    "brake": 0.18,
+    "takeoffHeight": 4.5,
+    "allowMidAirStart": true,
+    "carryEnabled": true,
+    "carryPlayers": true,
+    "carryMobs": true,
+    "carryRange": 5.0,
+    "carrySpeedMultiplier": 0.8,
+    "passengerCanLeave": true,
+    "excludedEntities": [
+      "minecraft:armor_stand"
+    ],
+    "maxCarryWidth": 1.5,
+    "maxCarryHeight": 3.0
+  }
+}
